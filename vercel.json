@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "functions": {
+    "api/guard.js": { "runtime": "edge" }
+  },
+  "routes": [
+    { "src": "/api/.*", "dest": "/api/guard.js" },
+    { "src": "/(.*)", "dest": "/api/guard.js" }
+  ]
+}
